@@ -361,3 +361,5 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+/ECommerceDomain/INTERVIEW_NOTES_DAY_1.md
+/ECommerceDomain/INTERVIEW_NOTES_DAY_2_3.md
